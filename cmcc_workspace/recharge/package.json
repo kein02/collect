@@ -1,0 +1,8 @@
+{
+  "name": "wednesday-recharge-local",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check static/app.js"
+  }
+}

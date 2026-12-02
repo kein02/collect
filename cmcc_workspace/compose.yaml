@@ -1,0 +1,9 @@
+# 兼容原来的默认入口；部署配置统一维护在 docker-compose.yaml。
+services:
+  lingxi:
+    extends:
+      file: docker-compose.yaml
+      service: lingxi
+
+volumes:
+  lingxi-data:

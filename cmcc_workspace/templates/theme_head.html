@@ -1,0 +1,19 @@
+{% if workspace_csrf_token is defined %}
+<meta name="workspace-csrf-token" content="{{ workspace_csrf_token() }}">
+{% endif %}
+{% if workspace_features %}
+<meta name="workspace-features" content="{{ workspace_features() | tojson | forceescape }}">
+{% if workspace_network is defined %}
+<meta name="workspace-network" content="{{ workspace_network() | tojson | forceescape }}">
+<script src="/static/network.js"></script>
+{% endif %}
+{% if ui_bridge_nonce is defined %}
+{% set _bridge_nonce = ui_bridge_nonce() %}
+{% if _bridge_nonce %}
+<meta name="workspace-csp-nonce" content="{{ _bridge_nonce }}">
+{% endif %}
+{% endif %}
+{% endif %}
+<script src="/static/theme.js"></script>
+<link rel="stylesheet" href="/static/theme.css">
+<link rel="stylesheet" href="/static/workspace-accounts.css?v=rail-1">
