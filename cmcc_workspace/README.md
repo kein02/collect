@@ -4,7 +4,7 @@
 
 ## 下载和启动
 
-从 [GitHub Releases](https://github.com/x-dr/cmcc_workspace/releases/latest) 下载与你的设备匹配的客户端。发布页提供版本说明和 `SHA256SUMS.txt` 校验文件。
+本仓库收录的是源码，从 [Releases](https://github.com/kein02/collect/releases) 查看版本说明；当前版本未附带预编译客户端安装包。如需 Windows / Android 客户端，请关注上游项目的发布渠道（原 `x-dr/cmcc_workspace` 仓库现已下线）。Linux 与 Docker 可按下方说明从源码运行。
 
 支持 Linux 源码运行：安装 Python 3.12+，执行 `python3 -m venv .venv`、`.venv/bin/python -m pip install -r requirements.txt`，再运行 `./start.sh`。无需桌面环境，账号和任务使用 Linux 本地密钥加密保存。安装、监听、数据备份和 systemd 示例见 [Linux 运行说明](docs/LINUX.md)。
 
