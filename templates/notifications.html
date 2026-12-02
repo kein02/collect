@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>消息推送 · 本地工具台</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/static/notifications.css">
+  <script src="/static/notifications.js" defer></script>
+  {% with workspace_features = none %}{% include 'theme_head.html' %}{% endwith %}
+</head>
+<body class="notifications-page">
+  <main class="notifications-card">
+    <div class="notifications-brand"><span aria-hidden="true">◇</span> 本地工具台</div>
+    <h1>消息推送</h1>
+    <p class="notifications-note">配置后，本地后台出现错误时会推送摘要；也可以手动发送测试消息。所有配置保存在本机加密数据库中，不上传。</p>
+    <form id="notification-form">
+      <label class="notifications-field"><span>启用推送</span><input id="notification-enabled" name="enabled" type="checkbox"></label>
+      <label class="notifications-field"><span>相同事件最小间隔（秒）</span><input id="notification-interval" name="min_interval" type="number" min="0" max="86400" step="60"></label>
+      <label class="notifications-field"><span>Bark 地址</span><input id="notification-bark" name="bark" type="url" placeholder="https://api.day.app/你的key" autocomplete="off"></label>
+      <label class="notifications-field"><span>Server酱 SendKey</span><input id="notification-serverchan" name="serverchan" type="text" placeholder="留空保持不变" autocomplete="off"></label>
+      <label class="notifications-field"><span>PushPlus Token</span><input id="notification-pushplus" name="pushplus" type="text" placeholder="留空保持不变" autocomplete="off"></label>
+      <p id="notification-feedback" class="notifications-feedback" role="alert" hidden></p>
+      <div class="notifications-actions">
+        <button id="notification-save" class="notifications-primary" type="submit">保存设置</button>
+        <button id="notification-test" class="notifications-secondary" type="button">发送测试</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

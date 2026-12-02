@@ -1,0 +1,19 @@
+:root{font-family:Inter,"Segoe UI","Microsoft YaHei",sans-serif;color:#17365b;background:#f3f6fb}
+*{box-sizing:border-box}
+.notifications-page{margin:0;min-height:100dvh;display:grid;place-items:center;padding:28px}
+.notifications-card{width:100%;max-width:560px;background:#fff;border:1px solid #e0e8f3;border-radius:16px;padding:32px;box-shadow:0 14px 50px #243f6410}
+.notifications-brand{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;margin-bottom:24px;color:#59718f}
+.notifications-brand span{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#edf4ff;color:#1764ff;font-size:29px}
+.notifications-card h1{margin:0 0 12px;font-size:26px}
+.notifications-note{font-size:13px;color:#526b89;line-height:1.85;margin:0 0 24px}
+.notifications-field{display:block;margin-top:18px;color:#526b89;font-size:13px}
+.notifications-field input[type=text],.notifications-field input[type=url],.notifications-field input[type=number]{display:block;width:100%;margin-top:9px;padding:12px 14px;border:1px solid #dce5f2;border-radius:7px;background:#fff;color:#254365;font:inherit;font-size:15px;line-height:1.5;min-height:46px}
+.notifications-field input[type=checkbox]{margin-right:8px;accent-color:#1764ff}
+.notifications-actions{display:flex;gap:12px;margin-top:28px}
+.notifications-primary,.notifications-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 20px;border-radius:7px;font:inherit;font-size:14px;cursor:pointer}
+.notifications-primary{border:1px solid #1764ff;background:#1764ff;color:#fff}
+.notifications-secondary{border:1px solid #dce5f2;background:#fff;color:#254365}
+.notifications-primary:disabled,.notifications-secondary:disabled{opacity:.55;cursor:not-allowed}
+.notifications-feedback{font-size:13px;line-height:1.8;padding:12px 14px;border-radius:7px;background:#fff2f3;color:#a23b4b}
+.notifications-feedback.success{background:#eaf7f1;color:#137154}
+@media(max-width:600px){.notifications-card{padding:24px}.notifications-actions{flex-direction:column}}

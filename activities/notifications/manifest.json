@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "version": "1.0.0",
+  "id": "notifications",
+  "title": "消息推送",
+  "home": "/notifications",
+  "module": "activities.notifications.plugin",
+  "temporary": false
+}
